@@ -1,0 +1,74 @@
+{
+ "v": 1,
+ "minBuild": null,
+ "maxBuild": null,
+ "update": {
+  "below": 0
+ },
+ "set": {
+  "ads.maxPerDay": 6,
+  "ads.interFrom": 10,
+  "ads.interEvery": 2,
+  "ads.interMinSec": 120,
+  "ads.graceDays": 2,
+  "ads.calmMoves": 8,
+  "ads.rewardedPerDay": 20,
+  "ads.rewardedReserve": 3,
+  "ads.doubleEvery": 2,
+  "ads.doublePillSec": 3,
+  "shop.freeCoins": 40,
+  "shop.freeH": 4,
+  "shop.gemFilm.gems": 3,
+  "shop.gemFilm.perDay": 3,
+  "shop.tryFilm.perDay": 1,
+  "coins.min": 5,
+  "coins.max": 10,
+  "gemEvery": 10,
+  "achievementGems": 5,
+  "stars.worldAll.gems": 3,
+  "levels.milestone.gems": 10,
+  "daily.challenge.coins": 30,
+  "daily.challenge.gems": 1,
+  "powerPrice.freeze": 60,
+  "powerPrice.hint": 80,
+  "shop.swap.perDay": 1,
+  "shop.swap.perDayAll": 3,
+  "classic.introAt": 10,
+  "review.minSessions": 3,
+  "review.gapDays": 60
+ },
+ "experiments": [
+  {
+   "id": "inter_cap",
+   "on": false,
+   "newOnly": true,
+   "start": "",
+   "split": [
+    50,
+    50
+   ],
+   "groups": {
+    "A": {
+     "ads.maxPerDay": 4
+    },
+    "B": {}
+   }
+  },
+  {
+   "id": "double_every",
+   "on": false,
+   "newOnly": true,
+   "start": "",
+   "split": [
+    50,
+    50
+   ],
+   "groups": {
+    "A": {},
+    "B": {
+     "ads.doubleEvery": 1
+    }
+   }
+  }
+ ]
+}
